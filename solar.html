@@ -1,0 +1,3439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Sytrac Nigeria Limited provides professional solar energy solutions including solar panels, hybrid inverters, lithium batteries, tubular batteries and complete solar installations.">
+
+    <title>
+        Solar Energy Solutions | Sytrac Nigeria Limited
+    </title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!-- AOS -->
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+
+    <style>
+
+        /* =====================================================
+           SOLAR HERO
+        ===================================================== */
+
+        .solar-hero {
+
+            min-height: 600px;
+
+            background:
+
+                linear-gradient(
+                    rgba(0, 25, 55, .72),
+                    rgba(0, 25, 55, .72)
+                ),
+
+                url("images/solar-hero.jpg")
+                center / cover;
+
+            display: flex;
+
+            align-items: center;
+
+            color: #fff;
+
+            padding: 120px 20px;
+
+        }
+
+
+        .solar-hero-content {
+
+            max-width: 750px;
+
+        }
+
+
+        .solar-hero-content span {
+
+            color: #7bc1ff;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+        }
+
+
+        .solar-hero-content h1 {
+
+            font-size: 58px;
+
+            line-height: 1.15;
+
+            margin: 18px 0;
+
+        }
+
+
+        .solar-hero-content p {
+
+            font-size: 16px;
+
+            line-height: 1.8;
+
+            color:
+                rgba(255,255,255,.85);
+
+            max-width: 650px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .solar-hero-buttons {
+
+            display: flex;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+
+        /* =====================================================
+           SOLAR INTRO
+        ===================================================== */
+
+        .solar-intro {
+
+            background: #fff;
+
+        }
+
+
+        .solar-intro-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+
+        }
+
+
+        .solar-intro-image {
+
+            position: relative;
+
+        }
+
+
+        .solar-intro-image img {
+
+            width: 100%;
+
+            height: 550px;
+
+            object-fit: cover;
+
+            border-radius: 10px;
+
+        }
+
+
+        .solar-floating-card {
+
+            position: absolute;
+
+            right: -25px;
+
+            bottom: 30px;
+
+            background: #0755a5;
+
+            color: #fff;
+
+            padding: 25px;
+
+            width: 210px;
+
+            border-radius: 7px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,0,0,.2);
+
+        }
+
+
+        .solar-floating-card i {
+
+            font-size: 30px;
+
+            color: #7bc1ff;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .solar-floating-card strong {
+
+            display: block;
+
+            font-size: 25px;
+
+        }
+
+
+        .solar-floating-card span {
+
+            font-size: 11px;
+
+            color:
+                rgba(255,255,255,.7);
+
+        }
+
+
+        .solar-intro-content h2 {
+
+            font-size: 42px;
+
+            line-height: 1.3;
+
+            margin: 15px 0 20px;
+
+        }
+
+
+        .solar-intro-content > p {
+
+            color: #777;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+            margin-bottom: 20px;
+
+        }
+
+
+
+        /* =====================================================
+           SOLAR PRODUCTS
+        ===================================================== */
+
+        .solar-products {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .solar-products-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+
+        }
+
+
+        .solar-product-card {
+
+            background: #fff;
+
+            border-radius: 8px;
+
+            overflow: hidden;
+
+            transition: .4s;
+
+            box-shadow:
+                0 5px 20px
+                rgba(0,0,0,.05);
+
+        }
+
+
+        .solar-product-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,.12);
+
+        }
+
+
+        .solar-product-image {
+
+            height: 220px;
+
+            overflow: hidden;
+
+        }
+
+
+        .solar-product-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: .5s;
+
+        }
+
+
+        .solar-product-card:hover
+        .solar-product-image img {
+
+            transform:
+                scale(1.08);
+
+        }
+
+
+        .solar-product-content {
+
+            padding: 25px;
+
+        }
+
+
+        .solar-product-content h3 {
+
+            font-size: 18px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .solar-product-content p {
+
+            font-size: 12px;
+
+            color: #777;
+
+            line-height: 1.7;
+
+        }
+
+
+
+        /* =====================================================
+           CAPACITY SECTION
+        ===================================================== */
+
+        .capacity-section {
+
+            background: #071b30;
+
+            color: #fff;
+
+        }
+
+
+        .capacity-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(5, 1fr);
+
+            gap: 15px;
+
+        }
+
+
+        .capacity-card {
+
+            border:
+                1px solid
+                rgba(255,255,255,.12);
+
+            padding: 30px 15px;
+
+            text-align: center;
+
+            border-radius: 7px;
+
+            transition: .4s;
+
+        }
+
+
+        .capacity-card:hover {
+
+            background: #0755a5;
+
+            transform:
+                translateY(-7px);
+
+        }
+
+
+        .capacity-card i {
+
+            font-size: 28px;
+
+            color: #7bc1ff;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .capacity-card h3 {
+
+            font-size: 24px;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .capacity-card p {
+
+            font-size: 11px;
+
+            color:
+                rgba(255,255,255,.6);
+
+        }
+
+
+
+        /* =====================================================
+           SOLAR SOLUTIONS
+        ===================================================== */
+
+        .solutions-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .solution-card {
+
+            padding: 40px 30px;
+
+            border:
+                1px solid #eee;
+
+            border-radius: 8px;
+
+            transition: .4s;
+
+        }
+
+
+        .solution-card:hover {
+
+            background: #0755a5;
+
+            color: #fff;
+
+            transform:
+                translateY(-8px);
+
+        }
+
+
+        .solution-icon {
+
+            width: 65px;
+
+            height: 65px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 50%;
+
+            background: #eef6ff;
+
+            color: #0755a5;
+
+            font-size: 27px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .solution-card:hover
+        .solution-icon {
+
+            background:
+                rgba(255,255,255,.15);
+
+            color: #fff;
+
+        }
+
+
+        .solution-card h3 {
+
+            font-size: 20px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .solution-card p {
+
+            color: #777;
+
+            font-size: 13px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .solution-card:hover p {
+
+            color:
+                rgba(255,255,255,.75);
+
+        }
+
+
+
+        /* =====================================================
+           SOLAR CALCULATOR
+        ===================================================== */
+
+        .calculator-section {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .calculator-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 50px;
+
+            align-items: start;
+
+        }
+
+
+        .calculator-info h2 {
+
+            font-size: 40px;
+
+            line-height: 1.3;
+
+            margin: 15px 0;
+
+        }
+
+
+        .calculator-info p {
+
+            color: #777;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .calculator {
+
+            background: #fff;
+
+            padding: 35px;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 10px 35px
+                rgba(0,0,0,.08);
+
+        }
+
+
+        .calculator h3 {
+
+            margin-bottom: 25px;
+
+            font-size: 22px;
+
+        }
+
+
+        .form-group {
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .form-group label {
+
+            display: block;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .form-group select,
+        .form-group input {
+
+            width: 100%;
+
+            padding: 13px 15px;
+
+            border:
+                1px solid #ddd;
+
+            border-radius: 5px;
+
+            outline: none;
+
+            font-family: inherit;
+
+            font-size: 13px;
+
+        }
+
+
+        .form-group select:focus,
+        .form-group input:focus {
+
+            border-color: #0755a5;
+
+        }
+
+
+        .calculate-btn {
+
+            width: 100%;
+
+            border: none;
+
+            cursor: pointer;
+
+            font-family: inherit;
+
+        }
+
+
+        .calculator-result {
+
+            display: none;
+
+            margin-top: 25px;
+
+            padding: 25px;
+
+            background: #eef6ff;
+
+            border-left:
+                4px solid #0755a5;
+
+            border-radius: 5px;
+
+        }
+
+
+        .calculator-result.active {
+
+            display: block;
+
+        }
+
+
+        .calculator-result h4 {
+
+            color: #0755a5;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .calculator-result p {
+
+            font-size: 13px;
+
+            color: #555;
+
+        }
+
+
+
+        /* =====================================================
+           INSTALLATION PROCESS
+        ===================================================== */
+
+        .installation-section {
+
+            background: #fff;
+
+        }
+
+
+        .installation-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .installation-card {
+
+            text-align: center;
+
+            position: relative;
+
+        }
+
+
+        .installation-number {
+
+            width: 70px;
+
+            height: 70px;
+
+            background: #0755a5;
+
+            color: #fff;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 22px;
+
+            font-weight: 700;
+
+            margin:
+                0 auto 20px;
+
+        }
+
+
+        .installation-card h3 {
+
+            font-size: 17px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .installation-card p {
+
+            color: #777;
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+        }
+
+
+
+        /* =====================================================
+           FAQ
+        ===================================================== */
+
+        .faq-section {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .faq-container {
+
+            max-width: 850px;
+
+            margin: auto;
+
+        }
+
+
+        .faq-item {
+
+            background: #fff;
+
+            margin-bottom: 12px;
+
+            border-radius: 6px;
+
+            overflow: hidden;
+
+        }
+
+
+        .faq-question {
+
+            width: 100%;
+
+            border: none;
+
+            background: #fff;
+
+            padding: 20px 25px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            cursor: pointer;
+
+            font-family: inherit;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            text-align: left;
+
+        }
+
+
+        .faq-question i {
+
+            transition: .3s;
+
+            color: #0755a5;
+
+        }
+
+
+        .faq-answer {
+
+            max-height: 0;
+
+            overflow: hidden;
+
+            transition:
+                max-height .4s ease;
+
+        }
+
+
+        .faq-answer p {
+
+            padding:
+                0 25px 20px;
+
+            color: #777;
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .faq-item.active
+        .faq-answer {
+
+            max-height: 200px;
+
+        }
+
+
+        .faq-item.active
+        .faq-question i {
+
+            transform:
+                rotate(180deg);
+
+        }
+
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .solar-cta {
+
+            background:
+
+                linear-gradient(
+                    rgba(0,40,90,.9),
+                    rgba(0,40,90,.9)
+                ),
+
+                url("images/solar-cta.jpg")
+                center / cover;
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+            color: #fff;
+
+        }
+
+
+        .solar-cta h2 {
+
+            font-size: 43px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .solar-cta p {
+
+            max-width: 650px;
+
+            margin:
+                0 auto 30px;
+
+            color:
+                rgba(255,255,255,.75);
+
+            font-size: 14px;
+
+        }
+
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media(max-width: 1100px) {
+
+            .solar-products-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .capacity-grid {
+
+                grid-template-columns:
+                    repeat(3, 1fr);
+
+            }
+
+        }
+
+
+        @media(max-width: 900px) {
+
+            .solar-intro-grid,
+            .calculator-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .solar-intro-image {
+
+                max-width: 700px;
+
+                margin: auto;
+
+            }
+
+
+            .solutions-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .installation-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+                row-gap: 50px;
+
+            }
+
+        }
+
+
+        @media(max-width: 600px) {
+
+            .solar-hero {
+
+                min-height: 550px;
+
+            }
+
+
+            .solar-hero-content h1 {
+
+                font-size: 38px;
+
+            }
+
+
+            .solar-hero-content p {
+
+                font-size: 14px;
+
+            }
+
+
+            .solar-products-grid,
+            .solutions-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .capacity-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .installation-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .solar-intro-image img {
+
+                height: 400px;
+
+            }
+
+
+            .solar-floating-card {
+
+                right: 15px;
+
+                bottom: 15px;
+
+            }
+
+
+            .solar-intro-content h2,
+            .calculator-info h2 {
+
+                font-size: 30px;
+
+            }
+
+
+            .calculator {
+
+                padding: 25px;
+
+            }
+
+
+            .solar-cta h2 {
+
+                font-size: 30px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    <div class="container top-bar-container">
+
+
+        <div class="top-left">
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08036821696
+
+            </span>
+
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07039398787
+
+            </span>
+
+
+            <!-- <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07086010226
+
+            </span> -->
+
+        </div>
+
+
+        <div class="top-right">
+
+            <span>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                sytracnigltd@gmail.com
+
+            </span>
+
+
+            <a href="#">
+
+                <i class="fab fa-facebook-f"></i>
+
+            </a>
+
+
+            <a href="#">
+
+                <i class="fab fa-instagram"></i>
+
+            </a>
+
+
+            <a href="#">
+
+                <i class="fab fa-linkedin-in"></i>
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<header class="main-header">
+
+    <div class="container nav-container">
+
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo-main">
+
+                SYTRAC
+
+            </span>
+
+            <span class="logo-sub">
+
+                NIGERIA LIMITED
+
+            </span>
+
+        </a>
+
+
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="about.html">
+
+                        About Us
+
+                    </a>
+
+                </li>
+
+
+                <li class="dropdown">
+
+                    <a href="services.html">
+
+                        Services
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </a>
+
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+
+                            <a href="solar.html"
+                               class="active">
+
+                                Solar Solutions
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="cctv.html">
+
+                                CCTV Security
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="tracking.html">
+
+                                Vehicle Tracking
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="services.html#access-control">
+
+                                Access Control
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <li>
+
+                    <a href="solar.html"
+                       class="active">
+
+                        Solar
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="cctv.html">
+
+                        CCTV
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="tracking.html">
+
+                        Tracking
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="projects.html">
+
+                        Projects
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="contact.html"
+                       class="nav-cta">
+
+                        Get A Quote
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+        </nav>
+
+
+
+        <button class="menu-toggle"
+                id="menuToggle">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="solar-hero">
+
+
+    <div class="container">
+
+
+        <div class="solar-hero-content"
+             data-aos="fade-up">
+
+
+            <span>
+
+                CLEAN ENERGY • SMART POWER
+
+            </span>
+
+
+            <h1>
+
+                Power Your Future
+
+                With Solar Energy
+
+            </h1>
+
+
+            <p>
+
+                Reliable solar power solutions
+                designed for homes, businesses,
+                offices and commercial facilities.
+
+                From solar panels and inverters
+                to batteries and complete
+                installations, we help you take
+                control of your energy.
+
+            </p>
+
+
+            <div class="solar-hero-buttons">
+
+
+                <a href="contact.html"
+                   class="btn btn-primary">
+
+                    Get A Solar Quote
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+                <a href="#calculator"
+                   class="btn btn-light">
+
+                    Estimate Your System
+
+                    <i class="fa-solid fa-calculator"></i>
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="solar-intro section-padding">
+
+
+    <div class="container solar-intro-grid">
+
+
+        <div class="solar-intro-image"
+             data-aos="fade-right">
+
+
+            <img src="images/solar-installation.jpg"
+                 alt="Professional Solar Installation">
+
+
+            <div class="solar-floating-card">
+
+
+                <i class="fa-solid fa-solar-panel"></i>
+
+
+                <strong>
+
+                    1KVA - 50KVA+
+
+                </strong>
+
+
+                <span>
+
+                    Solar system solutions
+                    for different power needs.
+
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="solar-intro-content"
+             data-aos="fade-left">
+
+
+            <span class="section-tag">
+
+                SOLAR ENERGY SOLUTIONS
+
+            </span>
+
+
+            <h2>
+
+                Reliable Power.
+
+                Lower Energy Costs.
+
+            </h2>
+
+
+            <p>
+
+                At Sytrac Nigeria Limited,
+                we provide professionally designed
+                solar energy systems that help
+                individuals and businesses enjoy
+                reliable electricity while reducing
+                dependence on conventional power.
+
+            </p>
+
+
+            <p>
+
+                We assess your energy requirements,
+                recommend the appropriate system
+                capacity and professionally install
+                the solution for you.
+
+            </p>
+
+
+            <a href="contact.html"
+               class="btn btn-primary">
+
+                Request A Solar Assessment
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PRODUCTS
+===================================================== -->
+
+<section class="solar-products section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                SOLAR COMPONENTS
+
+            </span>
+
+
+            <h2>
+
+                Everything You Need
+
+                For Your Solar System
+
+            </h2>
+
+
+            <p>
+
+                We provide complete solar solutions
+                using reliable system components.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="solar-products-grid">
+
+
+            <!-- PANEL -->
+
+            <div class="solar-product-card"
+                 data-aos="fade-up">
+
+
+                <div class="solar-product-image">
+
+
+                    <img src="images/solar-panels.jpg"
+                         alt="Solar Panels">
+
+
+                </div>
+
+
+                <div class="solar-product-content">
+
+
+                    <h3>
+
+                        Solar Panels
+
+                    </h3>
+
+
+                    <p>
+
+                        High-efficiency solar panels
+                        designed to convert sunlight
+                        into clean electrical energy.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- INVERTER -->
+
+            <div class="solar-product-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="solar-product-image">
+
+
+                    <img src="images/solar-inverter.jpg"
+                         alt="Solar Inverter">
+
+
+                </div>
+
+
+                <div class="solar-product-content">
+
+
+                    <h3>
+
+                        Solar Inverters
+
+                    </h3>
+
+
+                    <p>
+
+                        Hybrid and off-grid inverter
+                        solutions for efficient power
+                        management and backup energy.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- LITHIUM -->
+
+            <div class="solar-product-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="solar-product-image">
+
+
+                    <img src="images/lithium-battery.jpg"
+                         alt="Lithium Solar Battery">
+
+
+                </div>
+
+
+                <div class="solar-product-content">
+
+
+                    <h3>
+
+                        Lithium Batteries
+
+                    </h3>
+
+
+                    <p>
+
+                        Modern lithium battery storage
+                        systems designed for long-lasting
+                        and efficient energy storage.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- TUBULAR -->
+
+            <div class="solar-product-card"
+                 data-aos="fade-up"
+                 data-aos-delay="300">
+
+
+                <div class="solar-product-image">
+
+
+                    <img src="images/tubular-battery.jpg"
+                         alt="Tubular Battery">
+
+
+                </div>
+
+
+                <div class="solar-product-content">
+
+
+                    <h3>
+
+                        Tubular Batteries
+
+                    </h3>
+
+
+                    <p>
+
+                        Reliable deep-cycle battery
+                        options suitable for backup
+                        power and solar applications.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     CAPACITY
+===================================================== -->
+
+<section class="capacity-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading light">
+
+
+            <span class="section-tag">
+
+                SYSTEM CAPACITY
+
+            </span>
+
+
+            <h2>
+
+                Solar Solutions For
+
+                Different Energy Needs
+
+            </h2>
+
+
+            <p>
+
+                We can design systems based on
+                your energy consumption and
+                required backup duration.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="capacity-grid">
+
+
+            <div class="capacity-card">
+
+
+                <i class="fa-solid fa-bolt"></i>
+
+
+                <h3>
+
+                    1KVA
+
+                </h3>
+
+
+                <p>
+
+                    Basic home backup
+                    and essential appliances.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="capacity-card">
+
+
+                <i class="fa-solid fa-bolt"></i>
+
+
+                <h3>
+
+                    3KVA
+
+                </h3>
+
+
+                <p>
+
+                    Small homes and
+                    light office use.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="capacity-card">
+
+
+                <i class="fa-solid fa-bolt"></i>
+
+
+                <h3>
+
+                    5KVA
+
+                </h3>
+
+
+                <p>
+
+                    Medium homes,
+                    offices and shops.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="capacity-card">
+
+
+                <i class="fa-solid fa-bolt"></i>
+
+
+                <h3>
+
+                    10KVA
+
+                </h3>
+
+
+                <p>
+
+                    Larger homes and
+                    commercial applications.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="capacity-card">
+
+
+                <i class="fa-solid fa-bolt"></i>
+
+
+                <h3>
+
+                    50KVA+
+
+                </h3>
+
+
+                <p>
+
+                    Large commercial
+                    and industrial solutions.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     SOLAR SOLUTIONS
+===================================================== -->
+
+<section class="section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                OUR SOLUTIONS
+
+            </span>
+
+
+            <h2>
+
+                Solar Systems For
+
+                Every Environment
+
+            </h2>
+
+
+        </div>
+
+
+
+        <div class="solutions-grid">
+
+
+            <div class="solution-card"
+                 data-aos="fade-up">
+
+
+                <div class="solution-icon">
+
+                    <i class="fa-solid fa-house"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Residential Solar
+
+                </h3>
+
+
+                <p>
+
+                    Keep your home powered with
+                    solar systems designed to support
+                    essential appliances, lighting,
+                    entertainment and everyday needs.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="solution-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="solution-icon">
+
+                    <i class="fa-solid fa-building"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Commercial Solar
+
+                </h3>
+
+
+                <p>
+
+                    Reliable power solutions for
+                    offices, shops, hotels, schools,
+                    restaurants and other businesses.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="solution-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="solution-icon">
+
+                    <i class="fa-solid fa-industry"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Industrial Solar
+
+                </h3>
+
+
+                <p>
+
+                    Larger energy systems designed
+                    for facilities with higher power
+                    consumption and operational needs.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     CALCULATOR
+===================================================== -->
+
+<section class="calculator-section section-padding"
+         id="calculator">
+
+
+    <div class="container calculator-grid">
+
+
+        <div class="calculator-info"
+             data-aos="fade-right">
+
+
+            <span class="section-tag">
+
+                SOLAR ESTIMATOR
+
+            </span>
+
+
+            <h2>
+
+                Get An Idea Of
+
+                Your Solar Requirements
+
+            </h2>
+
+
+            <p>
+
+                Use our simple estimator to get
+                an initial idea of the solar system
+                capacity that may suit your needs.
+
+            </p>
+
+
+            <p>
+
+                This is only a preliminary estimate.
+                A professional site assessment is
+                recommended before purchasing or
+                installing a solar system.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="calculator"
+             data-aos="fade-left">
+
+
+            <h3>
+
+                Solar System Estimator
+
+            </h3>
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Property Type
+
+                </label>
+
+
+                <select id="propertyType">
+
+
+                    <option value="home">
+
+                        Residential Home
+
+                    </option>
+
+
+                    <option value="office">
+
+                        Office
+
+                    </option>
+
+
+                    <option value="shop">
+
+                        Shop / Small Business
+
+                    </option>
+
+
+                    <option value="commercial">
+
+                        Commercial Facility
+
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Number Of Rooms / Work Areas
+
+                </label>
+
+
+                <input type="number"
+                       id="rooms"
+                       min="1"
+                       value="3">
+
+
+            </div>
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Average Daily Power Usage
+
+                </label>
+
+
+                <select id="usage">
+
+
+                    <option value="low">
+
+                        Low Usage
+
+                    </option>
+
+
+                    <option value="medium">
+
+                        Medium Usage
+
+                    </option>
+
+
+                    <option value="high">
+
+                        High Usage
+
+                    </option>
+
+
+                    <option value="veryhigh">
+
+                        Very High Usage
+
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Desired Backup Duration
+
+                </label>
+
+
+                <select id="backup">
+
+
+                    <option value="4">
+
+                        4 Hours
+
+                    </option>
+
+
+                    <option value="8">
+
+                        8 Hours
+
+                    </option>
+
+
+                    <option value="12">
+
+                        12 Hours
+
+                    </option>
+
+
+                    <option value="24">
+
+                        24 Hours
+
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+
+            <button class="btn btn-primary calculate-btn"
+                    onclick="calculateSolar()">
+
+                Estimate My System
+
+                <i class="fa-solid fa-calculator"></i>
+
+            </button>
+
+
+
+            <div class="calculator-result"
+                 id="calculatorResult">
+
+
+                <h4>
+
+                    Your Preliminary Estimate
+
+                </h4>
+
+
+                <p id="resultText">
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     INSTALLATION PROCESS
+===================================================== -->
+
+<section class="installation-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                OUR PROCESS
+
+            </span>
+
+
+            <h2>
+
+                From Assessment
+
+                To Installation
+
+            </h2>
+
+
+            <p>
+
+                We make the process simple
+                and professional.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="installation-grid">
+
+
+            <div class="installation-card"
+                 data-aos="fade-up">
+
+
+                <div class="installation-number">
+
+                    01
+
+                </div>
+
+
+                <h3>
+
+                    Consultation
+
+                </h3>
+
+
+                <p>
+
+                    We discuss your power needs,
+                    budget and expectations.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="installation-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="installation-number">
+
+                    02
+
+                </div>
+
+
+                <h3>
+
+                    Site Assessment
+
+                </h3>
+
+
+                <p>
+
+                    We assess your location,
+                    electrical load and available
+                    installation space.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="installation-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="installation-number">
+
+                    03
+
+                </div>
+
+
+                <h3>
+
+                    System Design
+
+                </h3>
+
+
+                <p>
+
+                    We recommend the appropriate
+                    panels, inverter, batteries
+                    and system capacity.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="installation-card"
+                 data-aos="fade-up"
+                 data-aos-delay="300">
+
+
+                <div class="installation-number">
+
+                    04
+
+                </div>
+
+
+                <h3>
+
+                    Installation
+
+                </h3>
+
+
+                <p>
+
+                    Our technicians install,
+                    configure and test the system
+                    before handover.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FAQ
+===================================================== -->
+
+<section class="faq-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                FAQ
+
+            </span>
+
+
+            <h2>
+
+                Frequently Asked Questions
+
+            </h2>
+
+
+        </div>
+
+
+
+        <div class="faq-container">
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    How do I know the right solar capacity for my home?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        The right capacity depends on
+                        the appliances you want to power,
+                        their energy consumption and how
+                        long you need backup power.
+                        Our team can assess your load and
+                        recommend a suitable system.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    What is the difference between lithium
+                    and tubular batteries?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Lithium batteries generally offer
+                        longer cycle life, faster charging
+                        and lower maintenance requirements.
+                        Tubular batteries can be a more
+                        economical option depending on
+                        your application and budget.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Can solar power my entire house?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. A properly designed solar
+                        system can power an entire home.
+                        The system capacity must be matched
+                        to your total power consumption,
+                        available solar resources and
+                        desired backup duration.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Do you install solar systems for businesses?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. We provide solar solutions
+                        for homes, offices, shops, hotels,
+                        schools, commercial facilities and
+                        larger projects.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Do you provide maintenance after installation?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. We provide technical support,
+                        maintenance and system upgrades
+                        to help keep your solar installation
+                        operating efficiently.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="solar-cta">
+
+
+    <div data-aos="fade-up">
+
+
+        <span class="section-tag">
+
+            READY FOR SOLAR?
+
+        </span>
+
+
+        <h2>
+
+            Let's Build Your Solar Solution
+
+        </h2>
+
+
+        <p>
+
+            Tell us about your energy needs
+            and our team will help you find
+            the right solar solution.
+
+        </p>
+
+
+        <a href="contact.html"
+           class="btn btn-light">
+
+            Request A Solar Quote
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-about">
+
+
+            <a href="index.html"
+               class="footer-logo">
+
+                SYTRAC
+
+            </a>
+
+
+            <p>
+
+                Innovation, Speed & Technology.
+
+                Providing reliable solar energy,
+                security and tracking solutions
+                across Nigeria.
+
+            </p>
+
+
+            <div class="social-links">
+
+
+                <a href="#">
+
+                    <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-x-twitter"></i>
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+
+            <h3>
+
+                Quick Links
+
+            </h3>
+
+
+            <a href="index.html">
+
+                Home
+
+            </a>
+
+
+            <a href="about.html">
+
+                About Us
+
+            </a>
+
+
+            <a href="services.html">
+
+                Services
+
+            </a>
+
+
+            <a href="projects.html">
+
+                Projects
+
+            </a>
+
+
+            <a href="contact.html">
+
+                Contact
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+
+            <h3>
+
+                Services
+
+            </h3>
+
+
+            <a href="solar.html">
+
+                Solar Solutions
+
+            </a>
+
+
+            <a href="cctv.html">
+
+                CCTV Security
+
+            </a>
+
+
+            <a href="tracking.html">
+
+                Vehicle Tracking
+
+            </a>
+
+
+            <a href="services.html#access-control">
+
+                Access Control
+
+            </a>
+
+
+            <a href="services.html">
+
+                Maintenance
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-contact">
+
+
+            <h3>
+
+                Contact Us
+
+            </h3>
+
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08137642603
+
+            </p>
+
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08056026612
+
+            </p>
+
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07086010226
+
+            </p>
+
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                sytracnigltd@gmail.com
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+
+        <div class="container">
+
+
+            <p>
+
+                © 2026 Sytrac Nigeria Limited.
+
+                All Rights Reserved.
+
+            </p>
+
+
+            <p>
+
+                Innovation, Speed & Technology
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================================
+     WHATSAPP
+===================================================== -->
+
+<a href="https://wa.me/2348137642603"
+   class="whatsapp-button"
+   target="_blank">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button id="backToTop"
+        class="back-to-top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+    /* =====================================================
+       SOLAR ESTIMATOR
+    ===================================================== */
+
+    function calculateSolar() {
+
+        const property =
+            document.getElementById(
+                "propertyType"
+            ).value;
+
+
+        const rooms =
+            parseInt(
+                document.getElementById(
+                    "rooms"
+                ).value
+            ) || 1;
+
+
+        const usage =
+            document.getElementById(
+                "usage"
+            ).value;
+
+
+        const backup =
+            parseInt(
+                document.getElementById(
+                    "backup"
+                ).value
+            );
+
+
+        let baseCapacity = 1;
+
+
+        /*
+        Basic estimate only.
+
+        This is NOT a professional
+        electrical load calculation.
+        */
+
+
+        if (property === "home") {
+
+            baseCapacity = 1;
+
+        }
+
+        else if (property === "office") {
+
+            baseCapacity = 2;
+
+        }
+
+        else if (property === "shop") {
+
+            baseCapacity = 2;
+
+        }
+
+        else if (property === "commercial") {
+
+            baseCapacity = 5;
+
+        }
+
+
+        if (usage === "low") {
+
+            baseCapacity += 0;
+
+        }
+
+        else if (usage === "medium") {
+
+            baseCapacity += 1;
+
+        }
+
+        else if (usage === "high") {
+
+            baseCapacity += 2;
+
+        }
+
+        else if (usage === "veryhigh") {
+
+            baseCapacity += 4;
+
+        }
+
+
+        baseCapacity +=
+            Math.max(
+                0,
+                Math.floor(
+                    rooms / 3
+                )
+            );
+
+
+        if (backup >= 12) {
+
+            baseCapacity += 1;
+
+        }
+
+
+        let recommendedCapacity;
+
+
+        if (baseCapacity <= 2) {
+
+            recommendedCapacity =
+                "1KVA - 2KVA";
+
+        }
+
+        else if (baseCapacity <= 4) {
+
+            recommendedCapacity =
+                "3KVA - 5KVA";
+
+        }
+
+        else if (baseCapacity <= 8) {
+
+            recommendedCapacity =
+                "5KVA - 10KVA";
+
+        }
+
+        else if (baseCapacity <= 15) {
+
+            recommendedCapacity =
+                "10KVA - 20KVA";
+
+        }
+
+        else {
+
+            recommendedCapacity =
+                "20KVA+";
+
+        }
+
+
+        const result =
+            document.getElementById(
+                "calculatorResult"
+            );
+
+
+        const resultText =
+            document.getElementById(
+                "resultText"
+            );
+
+
+        resultText.innerHTML =
+
+            "Based on the information provided, " +
+
+            "your preliminary estimated solar " +
+
+            "system range is <strong>" +
+
+            recommendedCapacity +
+
+            "</strong>. " +
+
+            "For an accurate recommendation, " +
+
+            "our technical team should carry out " +
+
+            "a detailed load assessment and site survey.";
+
+
+        result.classList.add(
+            "active"
+        );
+
+    }
+
+
+
+    /* =====================================================
+       FAQ
+    ===================================================== */
+
+    const faqQuestions =
+        document.querySelectorAll(
+            ".faq-question"
+        );
+
+
+    faqQuestions.forEach(
+        function(question) {
+
+
+            question.addEventListener(
+                "click",
+                function() {
+
+
+                    const item =
+                        this.parentElement;
+
+
+                    const allItems =
+                        document.querySelectorAll(
+                            ".faq-item"
+                        );
+
+
+                    allItems.forEach(
+                        function(otherItem) {
+
+                            if (
+                                otherItem !== item
+                            ) {
+
+                                otherItem.classList.remove(
+                                    "active"
+                                );
+
+                            }
+
+                        }
+                    );
+
+
+                    item.classList.toggle(
+                        "active"
+                    );
+
+
+                }
+            );
+
+
+        }
+    );
+
+</script>
+
+
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+</script>
+
+
+<script>
+
+    AOS.init({
+
+        duration: 800,
+
+        once: true
+
+    });
+
+</script>
+
+
+<!-- Main JS -->
+
+<script src="js/script.js">
+</script>
+
+
+</body>
+
+</html>

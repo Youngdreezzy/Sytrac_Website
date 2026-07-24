@@ -1,0 +1,4307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Sytrac Nigeria Limited provides GPS vehicle tracking, fleet management, anti-theft vehicle tracking, motorcycle tracking and real-time fleet monitoring solutions across Nigeria.">
+
+    <title>
+        GPS Vehicle Tracking & Fleet Management | Sytrac Nigeria Limited
+    </title>
+
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!-- AOS ANIMATION -->
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+
+    <!-- LEAFLET MAP -->
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIINfQ3yBz5X2X9z3z9e7wQ5d5G5K5k5Z5Q="
+          crossorigin="">
+
+
+    <!-- MAIN CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+
+    <style>
+
+
+        /* =====================================================
+           TRACKING HERO
+        ===================================================== */
+
+        .tracking-hero {
+
+            min-height: 650px;
+
+            display: flex;
+
+            align-items: center;
+
+            color: #fff;
+
+            padding: 120px 20px;
+
+            background:
+
+                linear-gradient(
+                    rgba(0, 20, 45, .84),
+                    rgba(0, 20, 45, .84)
+                ),
+
+                url("images/tracking-hero.jpg")
+                center / cover
+                no-repeat;
+
+        }
+
+
+        .tracking-hero-content {
+
+            max-width: 760px;
+
+        }
+
+
+        .tracking-hero-content span {
+
+            color: #7bc1ff;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+        }
+
+
+        .tracking-hero-content h1 {
+
+            font-size: 58px;
+
+            line-height: 1.15;
+
+            margin: 18px 0;
+
+        }
+
+
+        .tracking-hero-content p {
+
+            max-width: 650px;
+
+            color:
+                rgba(255,255,255,.82);
+
+            font-size: 15px;
+
+            line-height: 1.8;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .tracking-hero-buttons {
+
+            display: flex;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+
+        /* =====================================================
+           TRACKING INTRO
+        ===================================================== */
+
+        .tracking-intro {
+
+            background: #fff;
+
+        }
+
+
+        .tracking-intro-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+
+        }
+
+
+        .tracking-intro-image {
+
+            position: relative;
+
+        }
+
+
+        .tracking-intro-image img {
+
+            width: 100%;
+
+            height: 540px;
+
+            object-fit: cover;
+
+            border-radius: 10px;
+
+        }
+
+
+        .tracking-status-card {
+
+            position: absolute;
+
+            right: -25px;
+
+            bottom: 30px;
+
+            background: #0755a5;
+
+            color: #fff;
+
+            padding: 25px;
+
+            width: 240px;
+
+            border-radius: 7px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,0,0,.2);
+
+        }
+
+
+        .tracking-status-card i {
+
+            font-size: 30px;
+
+            color: #7bc1ff;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .tracking-status-card strong {
+
+            display: block;
+
+            font-size: 18px;
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .tracking-status-card span {
+
+            font-size: 11px;
+
+            color:
+                rgba(255,255,255,.7);
+
+        }
+
+
+        .tracking-intro-content h2 {
+
+            font-size: 42px;
+
+            line-height: 1.3;
+
+            margin: 15px 0 20px;
+
+        }
+
+
+        .tracking-intro-content p {
+
+            color: #777;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+            margin-bottom: 18px;
+
+        }
+
+
+
+        /* =====================================================
+           TRACKING FEATURES
+        ===================================================== */
+
+        .tracking-features {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .tracking-feature-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+
+        }
+
+
+        .tracking-feature-card {
+
+            background: #fff;
+
+            padding: 30px 25px;
+
+            border-radius: 8px;
+
+            transition: .4s;
+
+            border:
+                1px solid #eee;
+
+        }
+
+
+        .tracking-feature-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,.1);
+
+            border-color:
+                #0755a5;
+
+        }
+
+
+        .tracking-feature-icon {
+
+            width: 60px;
+
+            height: 60px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background: #eef6ff;
+
+            color: #0755a5;
+
+            border-radius: 50%;
+
+            font-size: 25px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .tracking-feature-card h3 {
+
+            font-size: 17px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .tracking-feature-card p {
+
+            color: #777;
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+        }
+
+
+
+        /* =====================================================
+           LIVE TRACKING DEMO
+        ===================================================== */
+
+        .live-tracking {
+
+            background: #071b30;
+
+            color: #fff;
+
+        }
+
+
+        .live-tracking-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1.5fr;
+
+            gap: 40px;
+
+            align-items: stretch;
+
+        }
+
+
+        .tracking-dashboard {
+
+            background: #0d2945;
+
+            padding: 35px;
+
+            border-radius: 10px;
+
+        }
+
+
+        .tracking-dashboard h2 {
+
+            font-size: 30px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .tracking-dashboard > p {
+
+            color:
+                rgba(255,255,255,.65);
+
+            font-size: 13px;
+
+            line-height: 1.7;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .vehicle-status {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            padding: 15px;
+
+            border:
+                1px solid
+                rgba(255,255,255,.1);
+
+            border-radius: 7px;
+
+            margin-bottom: 12px;
+
+            cursor: pointer;
+
+            transition: .3s;
+
+        }
+
+
+        .vehicle-status:hover {
+
+            background:
+                rgba(255,255,255,.06);
+
+        }
+
+
+        .vehicle-status.active {
+
+            border-color:
+                #7bc1ff;
+
+            background:
+                rgba(123,193,255,.08);
+
+        }
+
+
+        .vehicle-icon {
+
+            width: 45px;
+
+            height: 45px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background: #0755a5;
+
+            border-radius: 6px;
+
+        }
+
+
+        .vehicle-info {
+
+            flex: 1;
+
+        }
+
+
+        .vehicle-info strong {
+
+            display: block;
+
+            font-size: 13px;
+
+        }
+
+
+        .vehicle-info span {
+
+            font-size: 10px;
+
+            color:
+                rgba(255,255,255,.5);
+
+        }
+
+
+        .vehicle-online {
+
+            width: 8px;
+
+            height: 8px;
+
+            border-radius: 50%;
+
+            background: #42d392;
+
+        }
+
+
+        .vehicle-offline {
+
+            width: 8px;
+
+            height: 8px;
+
+            border-radius: 50%;
+
+            background: #777;
+
+        }
+
+
+        .map-wrapper {
+
+            min-height: 500px;
+
+            background: #ddd;
+
+            border-radius: 10px;
+
+            overflow: hidden;
+
+            position: relative;
+
+        }
+
+
+        #trackingMap {
+
+            width: 100%;
+
+            height: 100%;
+
+            min-height: 500px;
+
+        }
+
+
+        .map-overlay {
+
+            position: absolute;
+
+            z-index: 999;
+
+            top: 20px;
+
+            right: 20px;
+
+            background: #fff;
+
+            color: #222;
+
+            padding: 15px 20px;
+
+            border-radius: 6px;
+
+            box-shadow:
+                0 5px 20px
+                rgba(0,0,0,.2);
+
+        }
+
+
+        .map-overlay strong {
+
+            display: block;
+
+            font-size: 13px;
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .map-overlay span {
+
+            font-size: 11px;
+
+            color: #777;
+
+        }
+
+
+
+        /* =====================================================
+           FLEET MANAGEMENT
+        ===================================================== */
+
+        .fleet-section {
+
+            background: #fff;
+
+        }
+
+
+        .fleet-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .fleet-card {
+
+            border:
+                1px solid #eee;
+
+            border-radius: 8px;
+
+            padding: 35px;
+
+            transition: .4s;
+
+        }
+
+
+        .fleet-card:hover {
+
+            transform:
+                translateY(-7px);
+
+            border-color:
+                #0755a5;
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,.08);
+
+        }
+
+
+        .fleet-card i {
+
+            font-size: 35px;
+
+            color: #0755a5;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .fleet-card h3 {
+
+            font-size: 20px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .fleet-card p {
+
+            font-size: 13px;
+
+            color: #777;
+
+            line-height: 1.8;
+
+        }
+
+
+        .fleet-card ul {
+
+            list-style: none;
+
+            padding: 0;
+
+            margin-top: 20px;
+
+        }
+
+
+        .fleet-card li {
+
+            font-size: 12px;
+
+            color: #555;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .fleet-card li i {
+
+            font-size: 12px;
+
+            margin-right: 8px;
+
+            color: #0755a5;
+
+        }
+
+
+
+        /* =====================================================
+           TRACKING SOLUTIONS
+        ===================================================== */
+
+        .solutions-section {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .solutions-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 20px;
+
+        }
+
+
+        .solution-card {
+
+            min-height: 330px;
+
+            padding: 35px;
+
+            color: #fff;
+
+            border-radius: 8px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: flex-end;
+
+            position: relative;
+
+            overflow: hidden;
+
+            background-size: cover;
+
+            background-position: center;
+
+        }
+
+
+        .solution-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    transparent,
+                    rgba(0,20,45,.95)
+                );
+
+        }
+
+
+        .solution-content {
+
+            position: relative;
+
+            z-index: 1;
+
+        }
+
+
+        .solution-content i {
+
+            font-size: 28px;
+
+            color: #7bc1ff;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .solution-content h3 {
+
+            font-size: 21px;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .solution-content p {
+
+            color:
+                rgba(255,255,255,.7);
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .solution-private {
+
+            background-image:
+                url("images/private-vehicle.jpg");
+
+        }
+
+
+        .solution-fleet {
+
+            background-image:
+                url("images/fleet-management.jpg");
+
+        }
+
+
+        .solution-logistics {
+
+            background-image:
+                url("images/logistics-tracking.jpg");
+
+        }
+
+
+
+        /* =====================================================
+           TRACKING PLANS
+        ===================================================== */
+
+        .plans-section {
+
+            background: #fff;
+
+        }
+
+
+        .plans-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+            align-items: stretch;
+
+        }
+
+
+        .plan-card {
+
+            border:
+                1px solid #eee;
+
+            border-radius: 10px;
+
+            padding: 35px;
+
+            position: relative;
+
+        }
+
+
+        .plan-card.featured {
+
+            border:
+                2px solid #0755a5;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,0,0,.1);
+
+        }
+
+
+        .popular-label {
+
+            position: absolute;
+
+            top: -14px;
+
+            left: 50%;
+
+            transform:
+                translateX(-50%);
+
+            background: #0755a5;
+
+            color: #fff;
+
+            padding: 7px 20px;
+
+            border-radius: 20px;
+
+            font-size: 10px;
+
+            font-weight: 600;
+
+            letter-spacing: 1px;
+
+        }
+
+
+        .plan-card h3 {
+
+            font-size: 22px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .plan-description {
+
+            color: #777;
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .plan-card ul {
+
+            list-style: none;
+
+            padding: 0;
+
+            margin: 0 0 25px;
+
+        }
+
+
+        .plan-card li {
+
+            font-size: 12px;
+
+            margin-bottom: 12px;
+
+            color: #555;
+
+        }
+
+
+        .plan-card li i {
+
+            color: #0755a5;
+
+            margin-right: 8px;
+
+        }
+
+
+
+        /* =====================================================
+           TRACKING PROCESS
+        ===================================================== */
+
+        .tracking-process {
+
+            background: #071b30;
+
+            color: #fff;
+
+        }
+
+
+        .tracking-process-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .tracking-process-card {
+
+            text-align: center;
+
+            padding: 20px;
+
+        }
+
+
+        .tracking-process-number {
+
+            width: 70px;
+
+            height: 70px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background: #0755a5;
+
+            color: #fff;
+
+            border-radius: 50%;
+
+            margin:
+                0 auto 20px;
+
+            font-size: 20px;
+
+            font-weight: 700;
+
+        }
+
+
+        .tracking-process-card h3 {
+
+            font-size: 17px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .tracking-process-card p {
+
+            color:
+                rgba(255,255,255,.6);
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+        }
+
+
+
+        /* =====================================================
+           FAQ
+        ===================================================== */
+
+        .tracking-faq {
+
+            background: #fff;
+
+        }
+
+
+        .faq-container {
+
+            max-width: 850px;
+
+            margin: auto;
+
+        }
+
+
+        .faq-item {
+
+            background: #f5f8fc;
+
+            margin-bottom: 12px;
+
+            border-radius: 6px;
+
+            overflow: hidden;
+
+        }
+
+
+        .faq-question {
+
+            width: 100%;
+
+            border: none;
+
+            background: transparent;
+
+            padding: 20px 25px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            cursor: pointer;
+
+            font-family: inherit;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            text-align: left;
+
+        }
+
+
+        .faq-question i {
+
+            color: #0755a5;
+
+            transition: .3s;
+
+        }
+
+
+        .faq-answer {
+
+            max-height: 0;
+
+            overflow: hidden;
+
+            transition:
+                max-height .4s ease;
+
+        }
+
+
+        .faq-answer p {
+
+            padding:
+                0 25px 20px;
+
+            color: #777;
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .faq-item.active
+        .faq-answer {
+
+            max-height: 200px;
+
+        }
+
+
+        .faq-item.active
+        .faq-question i {
+
+            transform:
+                rotate(180deg);
+
+        }
+
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .tracking-cta {
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+            color: #fff;
+
+            background:
+
+                linear-gradient(
+                    rgba(0,35,80,.9),
+                    rgba(0,35,80,.9)
+                ),
+
+                url("images/tracking-cta.jpg")
+                center / cover;
+
+        }
+
+
+        .tracking-cta h2 {
+
+            font-size: 43px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .tracking-cta p {
+
+            max-width: 650px;
+
+            margin:
+                0 auto 30px;
+
+            color:
+                rgba(255,255,255,.75);
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+        }
+
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media(max-width: 1100px) {
+
+            .tracking-feature-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media(max-width: 900px) {
+
+            .tracking-intro-grid,
+            .live-tracking-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .fleet-grid,
+            .solutions-grid,
+            .plans-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .tracking-process-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+                row-gap: 40px;
+
+            }
+
+
+            .tracking-status-card {
+
+                right: 15px;
+
+            }
+
+        }
+
+
+        @media(max-width: 600px) {
+
+            .tracking-hero {
+
+                min-height: 550px;
+
+            }
+
+
+            .tracking-hero-content h1 {
+
+                font-size: 38px;
+
+            }
+
+
+            .tracking-feature-grid,
+            .fleet-grid,
+            .solutions-grid,
+            .plans-grid,
+            .tracking-process-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .tracking-intro-image img {
+
+                height: 400px;
+
+            }
+
+
+            .tracking-status-card {
+
+                right: 15px;
+
+                bottom: 15px;
+
+            }
+
+
+            .tracking-intro-content h2 {
+
+                font-size: 30px;
+
+            }
+
+
+            .tracking-dashboard {
+
+                padding: 25px;
+
+            }
+
+
+            .tracking-cta h2 {
+
+                font-size: 30px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    <div class="container top-bar-container">
+
+
+        <div class="top-left">
+
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08036821696
+
+            </span>
+
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07039398787
+
+            </span>
+
+
+            <!-- <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07086010226
+
+            </span> -->
+
+
+        </div>
+
+
+        <div class="top-right">
+
+
+            <span>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                sytracnigltd@gmail.com
+
+            </span>
+
+
+            <a href="#">
+
+                <i class="fab fa-facebook-f"></i>
+
+            </a>
+
+
+            <a href="#">
+
+                <i class="fab fa-instagram"></i>
+
+            </a>
+
+
+            <a href="#">
+
+                <i class="fab fa-linkedin-in"></i>
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<header class="main-header">
+
+
+    <div class="container nav-container">
+
+
+        <a href="index.html"
+           class="logo">
+
+
+            <span class="logo-main">
+
+                SYTRAC
+
+            </span>
+
+
+            <span class="logo-sub">
+
+                NIGERIA LIMITED
+
+            </span>
+
+
+        </a>
+
+
+
+        <nav class="navbar">
+
+
+            <ul class="nav-links">
+
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="about.html">
+
+                        About Us
+
+                    </a>
+
+                </li>
+
+
+                <li class="dropdown">
+
+
+                    <a href="services.html">
+
+                        Services
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </a>
+
+
+                    <ul class="dropdown-menu">
+
+
+                        <li>
+
+                            <a href="solar.html">
+
+                                Solar Solutions
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="cctv.html">
+
+                                CCTV Security
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="tracking.html"
+                               class="active">
+
+                                Vehicle Tracking
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="services.html#access-control">
+
+                                Access Control
+
+                            </a>
+
+                        </li>
+
+
+                    </ul>
+
+
+                </li>
+
+
+                <li>
+
+                    <a href="solar.html">
+
+                        Solar
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="cctv.html">
+
+                        CCTV
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="tracking.html"
+                       class="active">
+
+                        Tracking
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="projects.html">
+
+                        Projects
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="contact.html"
+                       class="nav-cta">
+
+                        Get A Quote
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+
+        </nav>
+
+
+
+        <button class="menu-toggle"
+                id="menuToggle">
+
+
+            <i class="fa-solid fa-bars"></i>
+
+
+        </button>
+
+
+    </div>
+
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="tracking-hero">
+
+
+    <div class="container">
+
+
+        <div class="tracking-hero-content"
+             data-aos="fade-up">
+
+
+            <span>
+
+                GPS TRACKING • FLEET MANAGEMENT • SECURITY
+
+            </span>
+
+
+            <h1>
+
+                Know Where Your
+
+                Vehicle Is.
+
+                Anytime.
+
+            </h1>
+
+
+            <p>
+
+                Protect your vehicles, monitor your
+                fleet and gain complete visibility
+                with reliable GPS vehicle tracking
+                solutions from Sytrac Nigeria Limited.
+
+            </p>
+
+
+            <div class="tracking-hero-buttons">
+
+
+                <a href="contact.html"
+                   class="btn btn-primary">
+
+
+                    Get A Tracking Solution
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+                <a href="#liveTracking"
+                   class="btn btn-light">
+
+
+                    View Tracking Demo
+
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="tracking-intro section-padding">
+
+
+    <div class="container tracking-intro-grid">
+
+
+        <div class="tracking-intro-image"
+             data-aos="fade-right">
+
+
+            <img src="images/hero-3.jpg"
+                 alt="GPS Vehicle Tracking">
+
+
+            <div class="tracking-status-card">
+
+
+                <i class="fa-solid fa-satellite-dish"></i>
+
+
+                <strong>
+
+                    Real-Time Tracking
+
+                </strong>
+
+
+                <span>
+
+                    Monitor your vehicle's
+                    location and movement
+                    from anywhere.
+
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="tracking-intro-content"
+             data-aos="fade-left">
+
+
+            <span class="section-tag">
+
+                GPS VEHICLE TRACKING
+
+            </span>
+
+
+            <h2>
+
+                Stay Connected
+
+                To Your Vehicles
+
+            </h2>
+
+
+            <p>
+
+                Our GPS tracking solutions help
+                individuals and businesses maintain
+                visibility over their vehicles and
+                mobile assets.
+
+            </p>
+
+
+            <p>
+
+                Whether you own one private vehicle
+                or manage a large fleet, our tracking
+                solutions can help improve security,
+                monitor movement and support better
+                fleet operations.
+
+            </p>
+
+
+            <p>
+
+                Receive useful information about
+                vehicle location, routes, speed
+                and movement directly through your
+                tracking platform.
+
+            </p>
+
+
+            <a href="contact.html"
+               class="btn btn-primary">
+
+
+                Talk To A Tracking Specialist
+
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURES
+===================================================== -->
+
+<section class="tracking-features section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                SMART TRACKING
+
+            </span>
+
+
+            <h2>
+
+                Everything You Need
+
+                To Stay In Control
+
+            </h2>
+
+
+            <p>
+
+                Powerful features designed to
+                improve security and visibility.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="tracking-feature-grid">
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Real-Time Location
+
+                </h3>
+
+
+                <p>
+
+                    Know the current location of
+                    your vehicle or fleet and monitor
+                    movement remotely.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-route"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Route History
+
+                </h3>
+
+
+                <p>
+
+                    Review previous journeys and
+                    understand where vehicles have
+                    travelled.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-gauge-high"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Speed Monitoring
+
+                </h3>
+
+
+                <p>
+
+                    Monitor vehicle speed and
+                    receive alerts when predefined
+                    limits are exceeded.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="300">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-draw-polygon"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Geofencing
+
+                </h3>
+
+
+                <p>
+
+                    Create virtual boundaries and
+                    receive notifications when
+                    vehicles enter or leave areas.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-bell"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Instant Alerts
+
+                </h3>
+
+
+                <p>
+
+                    Receive important alerts about
+                    movement, speed and other
+                    tracking events.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-lock"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Anti-Theft Security
+
+                </h3>
+
+
+                <p>
+
+                    Improve vehicle security by
+                    maintaining visibility and
+                    monitoring unexpected movement.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-users"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Driver Monitoring
+
+                </h3>
+
+
+                <p>
+
+                    Gain useful insights into
+                    driving activity and vehicle
+                    usage.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="300">
+
+
+                <div class="tracking-feature-icon">
+
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+
+                </div>
+
+
+                <h3>
+
+                    Fleet Reports
+
+                </h3>
+
+
+                <p>
+
+                    Access useful reports to help
+                    businesses make informed fleet
+                    management decisions.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     LIVE TRACKING DEMO
+===================================================== -->
+
+<section class="live-tracking section-padding"
+         id="liveTracking">
+
+
+    <div class="container">
+
+
+        <div class="section-heading light">
+
+
+            <span class="section-tag">
+
+                LIVE TRACKING PLATFORM
+
+            </span>
+
+
+            <h2>
+
+                Monitor Your Vehicles
+
+                From Anywhere
+
+            </h2>
+
+
+            <p>
+
+                This interactive demo shows how
+                a GPS tracking dashboard can
+                display vehicles and their locations.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="live-tracking-grid">
+
+
+            <div class="tracking-dashboard">
+
+
+                <h2>
+
+                    My Fleet
+
+                </h2>
+
+
+                <p>
+
+                    Select a vehicle to view its
+                    current status on the map.
+
+                </p>
+
+
+
+                <div class="vehicle-status active"
+                     data-lat="6.5244"
+                     data-lng="3.3792"
+                     data-name="SYTRAC VEHICLE 01">
+
+
+                    <div class="vehicle-icon">
+
+                        <i class="fa-solid fa-car"></i>
+
+                    </div>
+
+
+                    <div class="vehicle-info">
+
+
+                        <strong>
+
+                            SYTRAC VEHICLE 01
+
+                        </strong>
+
+
+                        <span>
+
+                            Lagos Mainland
+
+                        </span>
+
+
+                    </div>
+
+
+                    <span class="vehicle-online"></span>
+
+
+                </div>
+
+
+
+                <div class="vehicle-status"
+                     data-lat="6.6018"
+                     data-lng="3.3515"
+                     data-name="SYTRAC VEHICLE 02">
+
+
+                    <div class="vehicle-icon">
+
+                        <i class="fa-solid fa-truck"></i>
+
+                    </div>
+
+
+                    <div class="vehicle-info">
+
+
+                        <strong>
+
+                            SYTRAC VEHICLE 02
+
+                        </strong>
+
+
+                        <span>
+
+                            Ikeja
+
+                        </span>
+
+
+                    </div>
+
+
+                    <span class="vehicle-online"></span>
+
+
+                </div>
+
+
+
+                <div class="vehicle-status"
+                     data-lat="6.4698"
+                     data-lng="3.5852"
+                     data-name="SYTRAC VEHICLE 03">
+
+
+                    <div class="vehicle-icon">
+
+                        <i class="fa-solid fa-van-shuttle"></i>
+
+                    </div>
+
+
+                    <div class="vehicle-info">
+
+
+                        <strong>
+
+                            SYTRAC VEHICLE 03
+
+                        </strong>
+
+
+                        <span>
+
+                            Lekki
+
+                        </span>
+
+
+                    </div>
+
+
+                    <span class="vehicle-online"></span>
+
+
+                </div>
+
+
+
+                <div class="vehicle-status"
+                     data-lat="6.4550"
+                     data-lng="3.3841"
+                     data-name="SYTRAC VEHICLE 04">
+
+
+                    <div class="vehicle-icon">
+
+                        <i class="fa-solid fa-motorcycle"></i>
+
+                    </div>
+
+
+                    <div class="vehicle-info">
+
+
+                        <strong>
+
+                            SYTRAC BIKE 01
+
+                        </strong>
+
+
+                        <span>
+
+                            Victoria Island
+
+                        </span>
+
+
+                    </div>
+
+
+                    <span class="vehicle-offline"></span>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="map-wrapper">
+
+
+                <div class="map-overlay">
+
+
+                    <strong id="selectedVehicle">
+
+                        SYTRAC VEHICLE 01
+
+                    </strong>
+
+
+                    <span>
+
+                        GPS Location Active
+
+                    </span>
+
+
+                </div>
+
+
+                <div id="trackingMap"></div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FLEET MANAGEMENT
+===================================================== -->
+
+<section class="fleet-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                FLEET MANAGEMENT
+
+            </span>
+
+
+            <h2>
+
+                Better Visibility.
+
+                Better Fleet Operations.
+
+            </h2>
+
+
+            <p>
+
+                Our tracking solutions help
+                businesses manage vehicles,
+                drivers and logistics more efficiently.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="fleet-grid">
+
+
+            <div class="fleet-card"
+                 data-aos="fade-up">
+
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+
+                <h3>
+
+                    Logistics & Delivery
+
+                </h3>
+
+
+                <p>
+
+                    Improve visibility across
+                    delivery operations and monitor
+                    vehicles while they are on the road.
+
+                </p>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Delivery Vehicle Monitoring
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Route Visibility
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Fleet Location Tracking
+
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+
+            <div class="fleet-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <i class="fa-solid fa-building"></i>
+
+
+                <h3>
+
+                    Corporate Fleets
+
+                </h3>
+
+
+                <p>
+
+                    Manage company vehicles and
+                    improve accountability with
+                    better tracking visibility.
+
+                </p>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Vehicle Monitoring
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Driver Activity
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Fleet Reports
+
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+
+            <div class="fleet-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+
+                <h3>
+
+                    Private Vehicle Security
+
+                </h3>
+
+
+                <p>
+
+                    Keep track of your personal
+                    vehicle and improve security
+                    with GPS monitoring.
+
+                </p>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Real-Time Location
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Movement Alerts
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Anti-Theft Monitoring
+
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     SOLUTIONS
+===================================================== -->
+
+<section class="solutions-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                TRACKING SOLUTIONS
+
+            </span>
+
+
+            <h2>
+
+                Built For Different
+
+                Vehicle Needs
+
+            </h2>
+
+
+        </div>
+
+
+
+        <div class="solutions-grid">
+
+
+            <div class="solution-card solution-private">
+
+
+                <div class="solution-content">
+
+
+                    <i class="fa-solid fa-car"></i>
+
+
+                    <h3>
+
+                        Private Vehicles
+
+                    </h3>
+
+
+                    <p>
+
+                        Monitor your personal vehicle,
+                        improve security and maintain
+                        location visibility.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="solution-card solution-fleet">
+
+
+                <div class="solution-content">
+
+
+                    <i class="fa-solid fa-truck"></i>
+
+
+                    <h3>
+
+                        Business Fleets
+
+                    </h3>
+
+
+                    <p>
+
+                        Manage multiple vehicles and
+                        improve fleet visibility with
+                        centralized tracking.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="solution-card solution-logistics">
+
+
+                <div class="solution-content">
+
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+
+
+                    <h3>
+
+                        Logistics & Delivery
+
+                    </h3>
+
+
+                    <p>
+
+                        Monitor delivery vehicles and
+                        improve operational visibility
+                        across your logistics network.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PLANS
+===================================================== -->
+
+<section class="plans-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                TRACKING OPTIONS
+
+            </span>
+
+
+            <h2>
+
+                Choose A Solution
+
+                That Fits Your Needs
+
+            </h2>
+
+
+            <p>
+
+                Our team can help you select
+                the right tracking setup based
+                on your vehicle and requirements.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="plans-grid">
+
+
+            <!-- BASIC -->
+
+            <div class="plan-card">
+
+
+                <h3>
+
+                    Personal
+
+                </h3>
+
+
+                <p class="plan-description">
+
+                    Suitable for individual vehicle
+                    owners who want basic GPS
+                    monitoring and security.
+
+                </p>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        GPS Location Tracking
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Vehicle Movement Monitoring
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Route History
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Security Alerts
+
+                    </li>
+
+
+                </ul>
+
+
+                <a href="contact.html"
+                   class="btn btn-primary">
+
+                    Get Started
+
+                </a>
+
+
+            </div>
+
+
+
+            <!-- BUSINESS -->
+
+            <div class="plan-card featured">
+
+
+                <span class="popular-label">
+
+                    MOST POPULAR
+
+                </span>
+
+
+                <h3>
+
+                    Business
+
+                </h3>
+
+
+                <p class="plan-description">
+
+                    Designed for businesses that
+                    manage multiple vehicles and
+                    need better fleet visibility.
+
+                </p>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Multi-Vehicle Tracking
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Fleet Dashboard
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Route History
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Geofencing
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Speed Monitoring
+
+                    </li>
+
+
+                </ul>
+
+
+                <a href="contact.html"
+                   class="btn btn-primary">
+
+                    Get Started
+
+                </a>
+
+
+            </div>
+
+
+
+            <!-- ENTERPRISE -->
+
+            <div class="plan-card">
+
+
+                <h3>
+
+                    Enterprise
+
+                </h3>
+
+
+                <p class="plan-description">
+
+                    Advanced tracking solutions
+                    for large fleets and complex
+                    business operations.
+
+                </p>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Large Fleet Management
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Advanced Reporting
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Driver Monitoring
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Custom Fleet Solutions
+
+                    </li>
+
+
+                </ul>
+
+
+                <a href="contact.html"
+                   class="btn btn-primary">
+
+                    Contact Us
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PROCESS
+===================================================== -->
+
+<section class="tracking-process section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading light">
+
+
+            <span class="section-tag">
+
+                HOW IT WORKS
+
+            </span>
+
+
+            <h2>
+
+                Get Your Vehicle
+
+                Connected
+
+            </h2>
+
+
+        </div>
+
+
+
+        <div class="tracking-process-grid">
+
+
+            <div class="tracking-process-card">
+
+
+                <div class="tracking-process-number">
+
+                    01
+
+                </div>
+
+
+                <h3>
+
+                    Consultation
+
+                </h3>
+
+
+                <p>
+
+                    Tell us about your vehicle
+                    or fleet and your tracking
+                    requirements.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-process-card">
+
+
+                <div class="tracking-process-number">
+
+                    02
+
+                </div>
+
+
+                <h3>
+
+                    Device Installation
+
+                </h3>
+
+
+                <p>
+
+                    Our team installs and configures
+                    the GPS tracking device.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-process-card">
+
+
+                <div class="tracking-process-number">
+
+                    03
+
+                </div>
+
+
+                <h3>
+
+                    Platform Setup
+
+                </h3>
+
+
+                <p>
+
+                    Your tracking account is
+                    configured for monitoring
+                    and management.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="tracking-process-card">
+
+
+                <div class="tracking-process-number">
+
+                    04
+
+                </div>
+
+
+                <h3>
+
+                    Start Tracking
+
+                </h3>
+
+
+                <p>
+
+                    Monitor your vehicle and
+                    receive relevant tracking
+                    information.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FAQ
+===================================================== -->
+
+<section class="tracking-faq section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                TRACKING FAQ
+
+            </span>
+
+
+            <h2>
+
+                Frequently Asked Questions
+
+            </h2>
+
+
+        </div>
+
+
+
+        <div class="faq-container">
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Can I track my vehicle from my phone?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. Depending on the tracking
+                        platform and device installed,
+                        you can monitor your vehicle
+                        using a smartphone, tablet or
+                        computer.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Can I track more than one vehicle?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. Fleet tracking solutions
+                        allow businesses to monitor
+                        multiple vehicles from a
+                        centralized platform.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    What happens if the vehicle moves unexpectedly?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Depending on the tracking
+                        system configuration, you may
+                        receive alerts about movement,
+                        geofence events or other
+                        predefined activities.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Can you install trackers on motorcycles?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. Tracking solutions can
+                        be configured for suitable
+                        motorcycles and other mobile
+                        assets.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+
+                <button class="faq-question">
+
+
+                    Do you provide fleet management solutions?
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </button>
+
+
+                <div class="faq-answer">
+
+
+                    <p>
+
+                        Yes. We can provide tracking
+                        solutions designed to help
+                        businesses improve visibility
+                        across their vehicle fleets.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="tracking-cta">
+
+
+    <div data-aos="fade-up">
+
+
+        <span class="section-tag">
+
+            TAKE CONTROL OF YOUR FLEET
+
+        </span>
+
+
+        <h2>
+
+            Start Tracking Your Vehicles
+
+        </h2>
+
+
+        <p>
+
+            Protect your vehicles, improve
+            fleet visibility and stay informed
+            about vehicle movement with a
+            reliable GPS tracking solution.
+
+        </p>
+
+
+        <a href="contact.html"
+           class="btn btn-light">
+
+
+            Request A Tracking Solution
+
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-about">
+
+
+            <a href="index.html"
+               class="footer-logo">
+
+                SYTRAC
+
+            </a>
+
+
+            <p>
+
+                Innovation, Speed & Technology.
+
+                Providing reliable solar energy,
+                security and tracking solutions
+                across Nigeria.
+
+            </p>
+
+
+            <div class="social-links">
+
+
+                <a href="#">
+
+                    <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-x-twitter"></i>
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+
+            <h3>
+
+                Quick Links
+
+            </h3>
+
+
+            <a href="index.html">
+
+                Home
+
+            </a>
+
+
+            <a href="about.html">
+
+                About Us
+
+            </a>
+
+
+            <a href="services.html">
+
+                Services
+
+            </a>
+
+
+            <a href="projects.html">
+
+                Projects
+
+            </a>
+
+
+            <a href="contact.html">
+
+                Contact
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+
+            <h3>
+
+                Services
+
+            </h3>
+
+
+            <a href="solar.html">
+
+                Solar Solutions
+
+            </a>
+
+
+            <a href="cctv.html">
+
+                CCTV Security
+
+            </a>
+
+
+            <a href="tracking.html">
+
+                Vehicle Tracking
+
+            </a>
+
+
+            <a href="services.html#access-control">
+
+                Access Control
+
+            </a>
+
+
+            <a href="services.html">
+
+                Maintenance
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-contact">
+
+
+            <h3>
+
+                Contact Us
+
+            </h3>
+
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08137642603 | 08056026612 | 07086010226
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                sytracnigltd@gmail.com
+
+            </p>
+
+            <p class="footadd">
+                <i class="fa-solid fa-location-dot">
+                <div><p></i><strong>Osun: </strong> Km 3, Kolade Plaza, Gbongan-Ibadan Express Road, Osogbo, Osun State</p>
+                <p></i><strong>Lagos: </strong> No, 9 Liasu Road, Egbe Ikotun, Lagos</p>
+                <p></i><strong>Abuja: </strong> No, 18 Behind 24 park, 2nd Avenue, Abuja</p></div>
+                
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+
+        <div class="container">
+
+
+            <p>
+
+                © 2026 Sytrac Nigeria Limited.
+
+                All Rights Reserved.
+
+            </p>
+
+
+            <p>
+
+                Innovation, Speed & Technology
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================================
+     WHATSAPP
+===================================================== -->
+
+<a href="https://wa.me/2348137642603"
+   class="whatsapp-button"
+   target="_blank">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button id="backToTop"
+        class="back-to-top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<!-- =====================================================
+     LEAFLET JS
+===================================================== -->
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin="">
+</script>
+
+
+
+<!-- =====================================================
+     TRACKING MAP JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+    /*
+    ========================================================
+    INITIALIZE MAP
+    ========================================================
+    */
+
+
+    const map =
+        L.map(
+            "trackingMap"
+        ).setView(
+            [6.5244, 3.3792],
+            11
+        );
+
+
+    L.tileLayer(
+
+        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+
+        {
+
+            maxZoom: 19,
+
+            attribution:
+                '&copy; OpenStreetMap contributors'
+
+        }
+
+    ).addTo(map);
+
+
+
+    /*
+    ========================================================
+    VEHICLE ICON
+    ========================================================
+    */
+
+
+    const vehicleIcon =
+        L.divIcon({
+
+            className:
+                "custom-vehicle-marker",
+
+            html:
+
+                '<div style="' +
+
+                'background:#0755a5;' +
+
+                'color:white;' +
+
+                'width:38px;' +
+
+                'height:38px;' +
+
+                'border-radius:50%;' +
+
+                'display:flex;' +
+
+                'align-items:center;' +
+
+                'justify-content:center;' +
+
+                'border:3px solid white;' +
+
+                'box-shadow:0 4px 12px rgba(0,0,0,.3);' +
+
+                '">' +
+
+                '<i class="fa-solid fa-car"></i>' +
+
+                '</div>',
+
+            iconSize:
+                [38, 38],
+
+            iconAnchor:
+                [19, 19]
+
+        });
+
+
+
+    /*
+    ========================================================
+    VEHICLE MARKERS
+    ========================================================
+    */
+
+
+    const vehicles = [
+
+        {
+
+            name:
+                "SYTRAC VEHICLE 01",
+
+            lat:
+                6.5244,
+
+            lng:
+                3.3792
+
+        },
+
+
+        {
+
+            name:
+                "SYTRAC VEHICLE 02",
+
+            lat:
+                6.6018,
+
+            lng:
+                3.3515
+
+        },
+
+
+        {
+
+            name:
+                "SYTRAC VEHICLE 03",
+
+            lat:
+                6.4698,
+
+            lng:
+                3.5852
+
+        },
+
+
+        {
+
+            name:
+                "SYTRAC BIKE 01",
+
+            lat:
+                6.4550,
+
+            lng:
+                3.3841
+
+        }
+
+    ];
+
+
+
+    const markers = {};
+
+
+
+    vehicles.forEach(
+
+        function(vehicle) {
+
+
+            const marker =
+
+                L.marker(
+
+                    [
+                        vehicle.lat,
+                        vehicle.lng
+                    ],
+
+                    {
+                        icon:
+                            vehicleIcon
+                    }
+
+                )
+
+                .addTo(map);
+
+
+            marker.bindPopup(
+
+                "<strong>" +
+
+                vehicle.name +
+
+                "</strong><br>" +
+
+                "GPS Tracking Active"
+
+            );
+
+
+            markers[
+                vehicle.name
+            ] = marker;
+
+
+        }
+
+    );
+
+
+
+    /*
+    ========================================================
+    VEHICLE SELECTION
+    ========================================================
+    */
+
+
+    const vehicleItems =
+
+        document.querySelectorAll(
+
+            ".vehicle-status"
+
+        );
+
+
+
+    vehicleItems.forEach(
+
+        function(vehicle) {
+
+
+            vehicle.addEventListener(
+
+                "click",
+
+                function() {
+
+
+                    vehicleItems.forEach(
+
+                        function(item) {
+
+                            item.classList.remove(
+                                "active"
+                            );
+
+                        }
+
+                    );
+
+
+                    this.classList.add(
+                        "active"
+                    );
+
+
+                    const lat =
+
+                        parseFloat(
+
+                            this.dataset.lat
+
+                        );
+
+
+                    const lng =
+
+                        parseFloat(
+
+                            this.dataset.lng
+
+                        );
+
+
+                    const name =
+
+                        this.dataset.name;
+
+
+                    map.setView(
+
+                        [
+                            lat,
+                            lng
+                        ],
+
+                        14
+
+                    );
+
+
+                    if (
+
+                        markers[name]
+
+                    ) {
+
+
+                        markers[name].openPopup();
+
+
+                    }
+
+
+                    document.getElementById(
+
+                        "selectedVehicle"
+
+                    ).textContent =
+
+                        name;
+
+
+                }
+
+            );
+
+
+        }
+
+    );
+
+
+
+    /* =====================================================
+       FAQ
+    ===================================================== */
+
+
+    const faqQuestions =
+
+        document.querySelectorAll(
+
+            ".faq-question"
+
+        );
+
+
+    faqQuestions.forEach(
+
+        function(question) {
+
+
+            question.addEventListener(
+
+                "click",
+
+                function() {
+
+
+                    const item =
+
+                        this.parentElement;
+
+
+                    const allItems =
+
+                        document.querySelectorAll(
+
+                            ".faq-item"
+
+                        );
+
+
+                    allItems.forEach(
+
+                        function(otherItem) {
+
+
+                            if (
+
+                                otherItem !== item
+
+                            ) {
+
+
+                                otherItem.classList.remove(
+
+                                    "active"
+
+                                );
+
+
+                            }
+
+
+                        }
+
+                    );
+
+
+                    item.classList.toggle(
+
+                        "active"
+
+                    );
+
+
+                }
+
+            );
+
+
+        }
+
+    );
+
+
+</script>
+
+
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+</script>
+
+
+<script>
+
+    AOS.init({
+
+        duration: 800,
+
+        once: true
+
+    });
+
+</script>
+
+
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="js/script.js">
+</script>
+
+
+</body>
+
+</html>

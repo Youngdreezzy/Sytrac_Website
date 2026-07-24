@@ -1,0 +1,2569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Sytrac Nigeria Limited's technology, solar energy, CCTV security, vehicle tracking, access control and smart security solutions.">
+
+    <title>
+        Our Services | Sytrac Nigeria Limited
+    </title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!-- AOS -->
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+
+    <style>
+
+
+        /* =====================================================
+           SERVICES PAGE HERO
+        ===================================================== */
+
+        .services-hero {
+
+            min-height: 470px;
+
+            background:
+
+                linear-gradient(
+                    rgba(0, 35, 75, .85),
+                    rgba(0, 35, 75, .85)
+                ),
+
+                url("images/services-hero.jpg")
+                center / cover;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            color: #fff;
+
+            padding: 100px 20px;
+
+        }
+
+
+        .services-hero-content {
+
+            max-width: 800px;
+
+        }
+
+
+        .services-hero-content span {
+
+            color: #65b6ff;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+        }
+
+
+        .services-hero-content h1 {
+
+            font-size: 52px;
+
+            line-height: 1.2;
+
+            margin: 15px 0;
+
+        }
+
+
+        .services-hero-content p {
+
+            color:
+                rgba(255,255,255,.8);
+
+            font-size: 15px;
+
+            max-width: 650px;
+
+            margin: auto;
+
+        }
+
+
+
+        /* =====================================================
+           MAIN SERVICE CARDS
+        ===================================================== */
+
+        .main-services-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .main-service-card {
+
+            background: #fff;
+
+            border-radius: 8px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 5px 25px
+                rgba(0,0,0,.08);
+
+            transition: .4s;
+
+        }
+
+
+        .main-service-card:hover {
+
+            transform:
+                translateY(-10px);
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,0,0,.15);
+
+        }
+
+
+        .main-service-image {
+
+            height: 250px;
+
+            overflow: hidden;
+
+        }
+
+
+        .main-service-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: .5s;
+
+        }
+
+
+        .main-service-card:hover
+        .main-service-image img {
+
+            transform:
+                scale(1.08);
+
+        }
+
+
+        .main-service-content {
+
+            padding: 30px;
+
+        }
+
+
+        .main-service-icon {
+
+            width: 60px;
+
+            height: 60px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background: #eef6ff;
+
+            color: #0755a5;
+
+            border-radius: 50%;
+
+            font-size: 25px;
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .main-service-content h3 {
+
+            font-size: 21px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .main-service-content p {
+
+            color: #777;
+
+            font-size: 13px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .service-link {
+
+            color: #0755a5;
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+        }
+
+
+        .service-link i {
+
+            transition: .3s;
+
+        }
+
+
+        .service-link:hover i {
+
+            transform:
+                translateX(5px);
+
+        }
+
+
+
+        /* =====================================================
+           FEATURED SERVICE
+        ===================================================== */
+
+        .featured-service {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .featured-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+
+        }
+
+
+        .featured-image {
+
+            position: relative;
+
+        }
+
+
+        .featured-image img {
+
+            height: 550px;
+
+            object-fit: cover;
+
+            border-radius: 10px;
+
+        }
+
+
+        .featured-badge {
+
+            position: absolute;
+
+            bottom: 30px;
+
+            left: 30px;
+
+            background: #0755a5;
+
+            color: #fff;
+
+            padding: 20px 25px;
+
+            border-radius: 5px;
+
+        }
+
+
+        .featured-badge strong {
+
+            display: block;
+
+            font-size: 28px;
+
+        }
+
+
+        .featured-badge span {
+
+            font-size: 11px;
+
+            opacity: .8;
+
+        }
+
+
+        .featured-content
+        .section-tag {
+
+            display: block;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .featured-content h2 {
+
+            font-size: 40px;
+
+            line-height: 1.3;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .featured-content > p {
+
+            color: #777;
+
+            font-size: 14px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .service-check-list {
+
+            list-style: none;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .service-check-list li {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            margin-bottom: 12px;
+
+            font-size: 14px;
+
+        }
+
+
+        .service-check-list i {
+
+            color: #0755a5;
+
+        }
+
+
+
+        /* =====================================================
+           SERVICE FEATURES
+        ===================================================== */
+
+        .features-section {
+
+            background: #071b30;
+
+            color: #fff;
+
+        }
+
+
+        .features-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+
+        }
+
+
+        .feature-card {
+
+            padding: 35px 25px;
+
+            border:
+                1px solid
+                rgba(255,255,255,.12);
+
+            border-radius: 7px;
+
+            transition: .4s;
+
+        }
+
+
+        .feature-card:hover {
+
+            background: #0755a5;
+
+            transform:
+                translateY(-8px);
+
+        }
+
+
+        .feature-card i {
+
+            color: #65b6ff;
+
+            font-size: 30px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .feature-card h3 {
+
+            font-size: 17px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .feature-card p {
+
+            font-size: 12px;
+
+            color:
+                rgba(255,255,255,.65);
+
+        }
+
+
+
+        /* =====================================================
+           ACCESS CONTROL
+        ===================================================== */
+
+        .access-section {
+
+            background: #fff;
+
+        }
+
+
+        .access-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+
+        }
+
+
+        .access-content h2 {
+
+            font-size: 40px;
+
+            line-height: 1.3;
+
+            margin: 15px 0;
+
+        }
+
+
+        .access-content > p {
+
+            color: #777;
+
+            font-size: 14px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .access-list {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 15px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .access-list div {
+
+            padding: 15px;
+
+            border:
+                1px solid #eee;
+
+            border-radius: 5px;
+
+            font-size: 13px;
+
+            font-weight: 500;
+
+        }
+
+
+        .access-list i {
+
+            color: #0755a5;
+
+            margin-right: 8px;
+
+        }
+
+
+        .access-image img {
+
+            height: 500px;
+
+            object-fit: cover;
+
+            border-radius: 10px;
+
+        }
+
+
+
+        /* =====================================================
+           MAINTENANCE
+        ===================================================== */
+
+        .maintenance-section {
+
+            background: #f5f8fc;
+
+        }
+
+
+        .maintenance-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .maintenance-card {
+
+            background: #fff;
+
+            padding: 35px;
+
+            text-align: center;
+
+            border-radius: 8px;
+
+            transition: .4s;
+
+        }
+
+
+        .maintenance-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,.08);
+
+        }
+
+
+        .maintenance-icon {
+
+            width: 70px;
+
+            height: 70px;
+
+            margin:
+                0 auto 20px;
+
+            background: #eef6ff;
+
+            color: #0755a5;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 50%;
+
+            font-size: 27px;
+
+        }
+
+
+        .maintenance-card h3 {
+
+            font-size: 18px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .maintenance-card p {
+
+            color: #777;
+
+            font-size: 13px;
+
+        }
+
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .services-cta {
+
+            background:
+
+                linear-gradient(
+                    rgba(0,40,90,.9),
+                    rgba(0,40,90,.9)
+                ),
+
+                url("images/services-cta.jpg")
+                center / cover;
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+            color: #fff;
+
+        }
+
+
+        .services-cta h2 {
+
+            font-size: 42px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .services-cta p {
+
+            max-width: 650px;
+
+            margin:
+                0 auto 30px;
+
+            color:
+                rgba(255,255,255,.75);
+
+            font-size: 14px;
+
+        }
+
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media(max-width: 1000px) {
+
+            .main-services-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .features-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media(max-width: 900px) {
+
+            .featured-grid,
+            .access-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .featured-image {
+
+                max-width: 700px;
+
+                margin: auto;
+
+            }
+
+
+            .access-image {
+
+                order: -1;
+
+            }
+
+
+            .maintenance-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media(max-width: 600px) {
+
+            .services-hero {
+
+                min-height: 370px;
+
+            }
+
+
+            .services-hero-content h1 {
+
+                font-size: 36px;
+
+            }
+
+
+            .main-services-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .features-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .maintenance-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .featured-image img,
+            .access-image img {
+
+                height: 400px;
+
+            }
+
+
+            .featured-content h2,
+            .access-content h2 {
+
+                font-size: 30px;
+
+            }
+
+
+            .access-list {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .services-cta h2 {
+
+                font-size: 30px;
+
+            }
+
+        }
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    <div class="container top-bar-container">
+
+
+        <div class="top-left">
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08036821696
+
+            </span>
+
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07039398787
+
+            </span>
+
+<!-- 
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07086010226
+
+            </span> -->
+
+        </div>
+
+
+        <div class="top-right">
+
+            <span>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                sytracnigltd@gmail.com
+
+            </span>
+
+
+            <a href="#">
+
+                <i class="fab fa-facebook-f"></i>
+
+            </a>
+
+
+            <a href="#">
+
+                <i class="fab fa-instagram"></i>
+
+            </a>
+
+
+            <a href="#">
+
+                <i class="fab fa-linkedin-in"></i>
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<header class="main-header">
+
+    <div class="container nav-container">
+
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo-main">
+
+                SYTRAC
+
+            </span>
+
+            <span class="logo-sub">
+
+                NIGERIA LIMITED
+
+            </span>
+
+        </a>
+
+
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="about.html">
+
+                        About Us
+
+                    </a>
+
+                </li>
+
+
+                <li class="dropdown">
+
+                    <a href="services.html"
+                       class="active">
+
+                        Services
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </a>
+
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+
+                            <a href="solar.html">
+
+                                Solar Solutions
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="cctv.html">
+
+                                CCTV Security
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="tracking.html">
+
+                                Vehicle Tracking
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a href="#access-control">
+
+                                Access Control
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <li>
+
+                    <a href="solar.html">
+
+                        Solar
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="cctv.html">
+
+                        CCTV
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="tracking.html">
+
+                        Tracking
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="projects.html">
+
+                        Projects
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="contact.html"
+                       class="nav-cta">
+
+                        Get A Quote
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+        </nav>
+
+
+
+        <button class="menu-toggle"
+                id="menuToggle">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="services-hero">
+
+
+    <div class="services-hero-content"
+         data-aos="fade-up">
+
+
+        <span>
+
+            WHAT WE DO
+
+        </span>
+
+
+        <h1>
+
+            Technology Solutions
+
+            For A Smarter Future
+
+        </h1>
+
+
+        <p>
+
+            From clean energy and smart
+            security to vehicle tracking,
+            we provide reliable solutions
+            designed around your needs.
+
+        </p>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     MAIN SERVICES
+===================================================== -->
+
+<section class="section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                OUR SERVICES
+
+            </span>
+
+
+            <h2>
+
+                Complete Technology Solutions
+
+            </h2>
+
+
+            <p>
+
+                Explore our core services designed
+                to keep you powered, protected
+                and connected.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="main-services-grid">
+
+
+            <!-- SOLAR -->
+
+            <div class="main-service-card"
+                 data-aos="fade-up">
+
+
+                <div class="main-service-image">
+
+
+                    <img src="images/solar-solution.jpg"
+                         alt="Solar Energy Solutions">
+
+
+                </div>
+
+
+                <div class="main-service-content">
+
+
+                    <div class="main-service-icon">
+
+                        <i class="fa-solid fa-solar-panel"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        Solar Energy Solutions
+
+                    </h3>
+
+
+                    <p>
+
+                        Complete solar power systems
+                        including solar panels, inverters,
+                        batteries and professional
+                        installation for homes and businesses.
+
+                    </p>
+
+
+                    <a href="solar.html"
+                       class="service-link">
+
+                        Explore Solar Solutions
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- CCTV -->
+
+            <div class="main-service-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="main-service-image">
+
+
+                    <img src="images/cctv-solution.jpg"
+                         alt="CCTV Security">
+
+
+                </div>
+
+
+                <div class="main-service-content">
+
+
+                    <div class="main-service-icon">
+
+                        <i class="fa-solid fa-video"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        CCTV Security Systems
+
+                    </h3>
+
+
+                    <p>
+
+                        Professional CCTV cameras,
+                        DVR and NVR systems, night vision
+                        and remote monitoring solutions
+                        for complete security.
+
+                    </p>
+
+
+                    <a href="cctv.html"
+                       class="service-link">
+
+                        Explore CCTV Solutions
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- TRACKING -->
+
+            <div class="main-service-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="main-service-image">
+
+
+                    <img src="images/tracking-solution.jpg"
+                         alt="Vehicle Tracking">
+
+
+                </div>
+
+
+                <div class="main-service-content">
+
+
+                    <div class="main-service-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        Vehicle Tracking
+
+                    </h3>
+
+
+                    <p>
+
+                        GPS vehicle tracking systems
+                        that help individuals and businesses
+                        monitor vehicles, manage fleets
+                        and improve security.
+
+                    </p>
+
+
+                    <a href="tracking.html"
+                       class="service-link">
+
+                        Explore Tracking
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ACCESS CONTROL -->
+
+            <div class="main-service-card"
+                 data-aos="fade-up">
+
+
+                <div class="main-service-image">
+
+
+                    <img src="images/access-control.jpg"
+                         alt="Access Control">
+
+
+                </div>
+
+
+                <div class="main-service-content">
+
+
+                    <div class="main-service-icon">
+
+                        <i class="fa-solid fa-fingerprint"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        Access Control
+
+                    </h3>
+
+
+                    <p>
+
+                        Control and manage access
+                        to your buildings with modern
+                        biometric, card and electronic
+                        access systems.
+
+                    </p>
+
+
+                    <a href="#access-control"
+                       class="service-link">
+
+                        Learn More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ALARM -->
+
+            <div class="main-service-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="main-service-image">
+
+
+                    <img src="images/alarm-system.jpg"
+                         alt="Alarm Systems">
+
+
+                </div>
+
+
+                <div class="main-service-content">
+
+
+                    <div class="main-service-icon">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        Alarm Systems
+
+                    </h3>
+
+
+                    <p>
+
+                        Smart alarm systems designed
+                        to alert you when unauthorized
+                        activity or security threats
+                        are detected.
+
+                    </p>
+
+
+                    <a href="contact.html"
+                       class="service-link">
+
+                        Request A Quote
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- MAINTENANCE -->
+
+            <div class="main-service-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="main-service-image">
+
+
+                    <img src="images/maintenance.jpg"
+                         alt="Technical Maintenance">
+
+
+                </div>
+
+
+                <div class="main-service-content">
+
+
+                    <div class="main-service-icon">
+
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        Maintenance & Support
+
+                    </h3>
+
+
+                    <p>
+
+                        Professional technical support,
+                        maintenance and upgrades to keep
+                        your technology systems performing
+                        reliably.
+
+                    </p>
+
+
+                    <a href="contact.html"
+                       class="service-link">
+
+                        Contact Support
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURED SOLAR
+===================================================== -->
+
+<section class="featured-service section-padding">
+
+
+    <div class="container featured-grid">
+
+
+        <div class="featured-image"
+             data-aos="fade-right">
+
+
+            <img src="images/solar-installation.jpg"
+                 alt="Solar Installation">
+
+
+            <div class="featured-badge">
+
+
+                <strong>
+
+                    1KVA - 50KVA+
+
+                </strong>
+
+
+                <span>
+
+                    Solar System Capacity
+
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="featured-content"
+             data-aos="fade-left">
+
+
+            <span class="section-tag">
+
+                SOLAR POWER
+
+            </span>
+
+
+            <h2>
+
+                Reliable Energy
+
+                For Your Home & Business
+
+            </h2>
+
+
+            <p>
+
+                We design and install solar energy
+                systems based on your specific
+                power requirements. Whether you
+                need backup power for essential
+                appliances or a complete energy
+                solution, we can help.
+
+            </p>
+
+
+            <ul class="service-check-list">
+
+
+                <li>
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Solar Panels
+
+                </li>
+
+
+                <li>
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Hybrid & Off-Grid Inverters
+
+                </li>
+
+
+                <li>
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Lithium & Tubular Batteries
+
+                </li>
+
+
+                <li>
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Solar Installation
+
+                </li>
+
+
+                <li>
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    System Maintenance
+
+                </li>
+
+
+            </ul>
+
+
+            <a href="solar.html"
+               class="btn btn-primary">
+
+                View Solar Solutions
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     SERVICE FEATURES
+===================================================== -->
+
+<section class="features-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading light">
+
+
+            <span class="section-tag">
+
+                WHY OUR SERVICES
+
+            </span>
+
+
+            <h2>
+
+                Solutions Built Around You
+
+            </h2>
+
+
+            <p>
+
+                We focus on quality, reliability
+                and professional service.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="features-grid">
+
+
+            <div class="feature-card"
+                 data-aos="fade-up">
+
+
+                <i class="fa-solid fa-compass-drafting"></i>
+
+
+                <h3>
+
+                    Custom Design
+
+                </h3>
+
+
+                <p>
+
+                    We design solutions based
+                    on your specific requirements,
+                    location and budget.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <i class="fa-solid fa-certificate"></i>
+
+
+                <h3>
+
+                    Quality Products
+
+                </h3>
+
+
+                <p>
+
+                    We use carefully selected
+                    products and components
+                    for dependable performance.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <i class="fa-solid fa-user-gear"></i>
+
+
+                <h3>
+
+                    Professional Installation
+
+                </h3>
+
+
+                <p>
+
+                    Our technicians handle
+                    installation and configuration
+                    with attention to detail.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="feature-card"
+                 data-aos="fade-up"
+                 data-aos-delay="300">
+
+
+                <i class="fa-solid fa-headset"></i>
+
+
+                <h3>
+
+                    After-Sales Support
+
+                </h3>
+
+
+                <p>
+
+                    We provide support and
+                    maintenance to keep your
+                    systems working efficiently.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     ACCESS CONTROL
+===================================================== -->
+
+<section class="access-section section-padding"
+         id="access-control">
+
+
+    <div class="container access-grid">
+
+
+        <div class="access-content"
+             data-aos="fade-right">
+
+
+            <span class="section-tag">
+
+                ACCESS CONTROL
+
+            </span>
+
+
+            <h2>
+
+                Control Who Enters
+
+                Your Space
+
+            </h2>
+
+
+            <p>
+
+                Improve security and control
+                access to your property with
+                modern access control systems.
+
+                Our solutions are suitable for
+                homes, offices, hotels, schools,
+                estates and commercial facilities.
+
+            </p>
+
+
+            <div class="access-list">
+
+
+                <div>
+
+                    <i class="fa-solid fa-fingerprint"></i>
+
+                    Biometric Access
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-id-card"></i>
+
+                    Card Access
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-key"></i>
+
+                    Electronic Locks
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-door-open"></i>
+
+                    Door Access Systems
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    Visitor Management
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    Attendance Systems
+
+                </div>
+
+
+            </div>
+
+
+            <a href="contact.html"
+               class="btn btn-primary">
+
+                Discuss Your Project
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="access-image"
+             data-aos="fade-left">
+
+
+            <img src="images/access-control.jpg"
+                 alt="Access Control System">
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     MAINTENANCE
+===================================================== -->
+
+<section class="maintenance-section section-padding">
+
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+
+            <span class="section-tag">
+
+                TECHNICAL SUPPORT
+
+            </span>
+
+
+            <h2>
+
+                We Don't Just Install.
+
+                We Support You.
+
+            </h2>
+
+
+            <p>
+
+                Our relationship with customers
+                continues after installation.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="maintenance-grid">
+
+
+            <div class="maintenance-card"
+                 data-aos="fade-up">
+
+
+                <div class="maintenance-icon">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Preventive Maintenance
+
+                </h3>
+
+
+                <p>
+
+                    Regular system checks and
+                    maintenance designed to prevent
+                    unexpected failures.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="maintenance-card"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+
+                <div class="maintenance-icon">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Fault Diagnosis
+
+                </h3>
+
+
+                <p>
+
+                    Our technicians help identify
+                    and resolve system issues
+                    quickly and efficiently.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="maintenance-card"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+
+                <div class="maintenance-icon">
+
+                    <i class="fa-solid fa-arrows-rotate"></i>
+
+                </div>
+
+
+                <h3>
+
+                    System Upgrades
+
+                </h3>
+
+
+                <p>
+
+                    Upgrade your existing systems
+                    with modern technology and
+                    improved capabilities.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="services-cta">
+
+
+    <div data-aos="fade-up">
+
+
+        <span class="section-tag">
+
+            READY TO GET STARTED?
+
+        </span>
+
+
+        <h2>
+
+            Let's Find The Right Solution
+
+            For You
+
+        </h2>
+
+
+        <p>
+
+            Tell us what you need and our team
+            will help you design a solution
+            that fits your requirements.
+
+        </p>
+
+
+        <a href="contact.html"
+           class="btn btn-light">
+
+            Request A Quote
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-about">
+
+
+            <a href="index.html"
+               class="footer-logo">
+
+                SYTRAC
+
+            </a>
+
+
+            <p>
+
+                Innovation, Speed & Technology.
+
+                Providing reliable solar energy,
+                security and tracking solutions
+                across Nigeria.
+
+            </p>
+
+
+            <div class="social-links">
+
+
+                <a href="#">
+
+                    <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a href="#">
+
+                    <i class="fab fa-x-twitter"></i>
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+
+            <h3>
+
+                Quick Links
+
+            </h3>
+
+
+            <a href="index.html">
+
+                Home
+
+            </a>
+
+
+            <a href="about.html">
+
+                About Us
+
+            </a>
+
+
+            <a href="services.html">
+
+                Services
+
+            </a>
+
+
+            <a href="projects.html">
+
+                Projects
+
+            </a>
+
+
+            <a href="contact.html">
+
+                Contact
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+
+            <h3>
+
+                Services
+
+            </h3>
+
+
+            <a href="solar.html">
+
+                Solar Solutions
+
+            </a>
+
+
+            <a href="cctv.html">
+
+                CCTV Security
+
+            </a>
+
+
+            <a href="tracking.html">
+
+                Vehicle Tracking
+
+            </a>
+
+
+            <a href="services.html#access-control">
+
+                Access Control
+
+            </a>
+
+
+            <a href="services.html">
+
+                Maintenance
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="footer-contact">
+
+
+            <h3>
+
+                Contact Us
+
+            </h3>
+
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                08036821696
+
+            </span>
+
+
+            <span>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07039398787
+
+            </span>
+
+
+            <!-- <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                07086010226
+
+            </p> -->
+
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                sytracnigltd@gmail.com
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+
+        <div class="container">
+
+
+            <p>
+
+                © 2026 Sytrac Nigeria Limited.
+
+                All Rights Reserved.
+
+            </p>
+
+
+            <p>
+
+                Innovation, Speed & Technology
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================================
+     WHATSAPP
+===================================================== -->
+
+<a href="https://wa.me/2348137642603"
+   class="whatsapp-button"
+   target="_blank">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button id="backToTop"
+        class="back-to-top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+</script>
+
+
+<!-- Main JS -->
+
+<script src="js/script.js">
+</script>
+
+
+</body>
+
+</html>
